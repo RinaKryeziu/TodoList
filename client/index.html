@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Todo-app</title>
+        <script
+            src="https://cdn.jsdelivr.net/npm/dompurify@3.0.5/dist/purify.min.js"
+            integrity="sha384-rneZSW/1QE+3/U5/u+/7eRNi/tRc+SzS+yXy36fltr1tDN9EHaVo1Bwz2Z8o8DA4"
+            crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div id="app">
+            <h2>Logga in</h2>
+            <form id="loginForm">
+                <label for="email">E-post:</label><br />
+                <input type="email" id="email" required /><br /><br />
+                <label for="password">Lösenord:</label><br />
+                <input type="password" id="password" required /><br /><br />
+                <button type="submit">Logga in</button>
+            </form>
+            <p id="loginStatus"></p>
+        </div>
+
+        <script src="index.js" defer></script>
+    </body>
+</html>
